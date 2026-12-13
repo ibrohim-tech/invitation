@@ -1,7 +1,7 @@
 # A Little Coffee Invitation
 
 ## Personalise
-Edit `config.js`: her name, your name, WhatsApp number (digits only, with country code), text, dates, times, colours.
+Edit `config.js`: her name, your name, Telegram username, text, dates, times, colours.
 
 ## Run locally
 Double-click `index.html`, or run `python -m http.server 8000` in this folder and open http://localhost:8000

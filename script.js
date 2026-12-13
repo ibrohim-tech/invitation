@@ -66,7 +66,6 @@ $("#form").onsubmit = (e) => {
   $("#sTime").textContent = time;
   $("#sNote").textContent = note || "No note";
   const msg = `Hi ${CONFIG.myName}! I'd love to get coffee ☕\nDay: ${day}\nTime: ${time}` + (note ? `\nNote: ${note}` : "");
-  const number = /^\d{8,15}$/.test(CONFIG.whatsappNumber) ? CONFIG.whatsappNumber : "";
-  $("#wa").href = `https://wa.me/${number}?text=${encodeURIComponent(msg)}`;
+  $("#wa").href = `https://t.me/${CONFIG.telegramUsername}?text=${encodeURIComponent(msg)}`;
   show("done");
 };

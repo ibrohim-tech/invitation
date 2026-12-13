@@ -4,7 +4,7 @@ const CONFIG = {
   myName: "Ibrohim",
   // Country code + number, digits only, e.g. 998 followed by 9 digits.
   // Left as is, WhatsApp will ask her to pick the contact herself.
-  whatsappNumber: "998932766683",
+  telegramUsername: "Ibrohim_Murodjonov",
 
   text: {
     teaser: "Someone has a little question for you...",
