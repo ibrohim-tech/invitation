@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>A Little Coffee Invitation</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Karla:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<noscript>Please turn on JavaScript to open your invitation.</noscript>
+<main>
+  <section id="envelope" class="screen active">
+    <h1 tabindex="-1" data-text="teaser"></h1>
+    <div class="env" aria-hidden="true">
+      <div class="back"></div>
+      <div class="letter">♡</div>
+      <div class="front"></div>
+      <div class="flap"></div>
+      <div class="seal">☕</div>
+    </div>
+    <button class="primary" id="open">Open your invitation</button>
+  </section>
+
+  <section id="invite" class="screen">
+    <svg class="cup" viewBox="0 0 160 140" aria-hidden="true">
+      <g class="steam" fill="none" stroke="var(--rose)" stroke-width="4" stroke-linecap="round">
+        <path d="M58 45q-10-10 0-20t0-18"/><path d="M78 45q10-10 0-20t0-18"/><path d="M98 45q-10-10 0-20t0-18"/>
+      </g>
+      <ellipse cx="78" cy="126" rx="68" ry="9" fill="var(--beige)"/>
+      <path d="M32 56h92v30c0 22-20 38-46 38S32 108 32 86z" fill="var(--coffee)"/>
+      <path d="M124 66h6a16 16 0 0 1 0 32h-10" fill="none" stroke="var(--coffee)" stroke-width="8"/>
+      <path d="M78 101c-25-15-11-31 0-19 11-12 25 4 0 19z" fill="var(--rose)"/>
+    </svg>
+    <h1 tabindex="-1" id="greeting"></h1>
+    <p data-text="subtitle"></p>
+    <h2 data-text="question"></h2>
+    <p data-text="description"></p>
+    <button class="primary" id="yes">I'd love to! ♡</button>
+    <button class="quiet" id="no">Maybe another time</button>
+    <p class="sign"></p>
+  </section>
+
+  <section id="later" class="screen">
+    <h1 tabindex="-1">No worries at all!</h1>
+    <p>Sometimes the best things are worth waiting for. The coffee invitation remains open. ☕</p>
+    <button class="quiet" id="back">Back to the invitation</button>
+  </section>
+
+  <section id="plan" class="screen">
+    <h1 tabindex="-1">Well, that's exciting! ♡</h1>
+    <p>Looks like we have a coffee date to plan!</p>
+    <form id="form">
+      <fieldset><legend>Preferred day</legend><div class="chips" id="days"></div></fieldset>
+      <fieldset><legend>Preferred time</legend><div class="chips" id="times"></div></fieldset>
+      <label for="note">A message, if you like</label>
+      <textarea id="note" rows="3" maxlength="300"></textarea>
+      <button class="primary">Let's make it happen!</button>
+    </form>
+  </section>
+
+  <section id="done" class="screen">
+    <h1 tabindex="-1">Perfect! Looking forward to it. ☕</h1>
+    <dl class="ticket">
+      <dt>Day</dt><dd id="sDay"></dd>
+      <dt>Time</dt><dd id="sTime"></dd>
+      <dt>Your note</dt><dd id="sNote"></dd>
+    </dl>
+    <a class="primary" id="wa" target="_blank" rel="noopener">Send it on WhatsApp</a>
+    <p>One last step: tap send in WhatsApp so your answer arrives.</p>
+    <button class="quiet" id="edit">Change my choice</button>
+  </section>
+</main>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
